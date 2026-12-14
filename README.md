@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Images/AURALUX_Logo_Color.png" alt="AURALUX" width="650">
+  <img src="Images/AURALUX_Logo_Transparent.png" alt="AURALUX" width="650">
 </p>
 
 
