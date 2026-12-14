@@ -1,0 +1,28 @@
+# Altium local caches and generated outputs
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbDoc.htm
+*.SchDoc.htm
+*.PrjPcbStructure
+*.PrjPCBStructure
+*.PrjPcbPreview
+*.DsnWrk
+*.PrjPcbLocal
+*.~*
+.~lock.*
+debug.log
+Status Report.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Future firmware build artifacts (not source files)
+/Firmware/**/Debug/
+/Firmware/**/Release/
+/Firmware/**/build/
